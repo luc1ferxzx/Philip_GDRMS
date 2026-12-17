@@ -48,6 +48,13 @@ The Philippines faces an average of **20 typhoons annually**. Current systems of
 
 -----
 
+## Performance Work (Newer Version)
+
+The system has changed since the code in this repository was published. The newer code is not included here.
+
+- **Hazard map data:** moved NOAH hazard data from GeoJSON to PMTiles to reduce memory load.
+- **Rust port:** ported the system to Rust so it can run on low-end devices.
+
 ## ⚙️ Setup & Installation
 
 ### 1\. Database Setup
